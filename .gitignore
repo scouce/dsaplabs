@@ -1,0 +1,10 @@
+# Simulink build artifacts and editor backups
+slprj/
+*.slxc
+*.asv
+*.mex*
+*.p
+
+# OS
+.DS_Store
+Thumbs.db
